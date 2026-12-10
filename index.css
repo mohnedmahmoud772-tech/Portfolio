@@ -2504,7 +2504,7 @@ i, svg, [class*="fa-"], [class^="fa-"] {
     .metric-box .num {
         font-size: clamp(1.1rem, 3.8vw, 1.35rem);
     }
-    .metric-box .lbl {
+    .metric-box .label {
         font-size: clamp(0.62rem, 2vw, 0.7rem);
         line-height: 1.25;
     }
@@ -2761,7 +2761,7 @@ i, svg, [class*="fa-"], [class^="fa-"] {
     .metric-box .num {
         font-size: 1.05rem;
     }
-    .metric-box .lbl {
+    .metric-box .label {
         font-size: 0.58rem;
     }
     .portrait-card {
